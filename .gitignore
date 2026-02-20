@@ -1,0 +1,17 @@
+# Sensitive Credentials (DO NOT REMOVE)
+.env
+
+# Application Logs
+*.log
+trading_bot.log
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Python Cache and Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
